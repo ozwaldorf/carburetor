@@ -5,9 +5,9 @@ set -uo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")" || exit 1
 
 # Packages nix-update cannot handle:
-#   docs, patch          - built from this repo, no version/src to update
+#   docs, patch, slk     - built from this repo, no version/src to update
 #   gtk, papirus-folders - src is another nixpkgs derivation's output, not a fetcher
-skip=(docs patch gtk papirus-folders)
+skip=(docs patch slk gtk papirus-folders)
 
 system=$(nix eval --impure --raw --expr builtins.currentSystem)
 mapfile -t packages < <(

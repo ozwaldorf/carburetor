@@ -65,6 +65,7 @@ This provides the following raw theme packages:
 - `pkgs.carburetor.hyprlock` - patched hyprlock config
 - `pkgs.carburetor.discord` - patched discord css
 - `pkgs.carburetor.papirus-folders` - patched papirus folders
+- `pkgs.carburetor.slk` - whiskers slk themes
 - `pkgs.carburetor.zed` - whiskers zed theme
 
 And the following tools:
@@ -99,6 +100,7 @@ carburetor = {
     };
     hyprland.enable = true;
     hyprlock.enable = true;
+    slk.enable = true;
     webcord = {
       enable = true;
       transparency = true;
@@ -241,6 +243,11 @@ You will then have the set of colorschemes available:
 
 A set of foot terminal configs can be found at [src/foot](./src/foot).
 
+#### Slk
+
+A set of [slk](https://github.com/gammons/slk) themes can be found at [src/slk](./src/slk), and can be copied into `~/.config/slk/themes/`.
+Pick one in slk with `Ctrl+y`.
+
 #### Base16
 
 A set of base16 configuration files for carburetor can be found at [src/base16](./src/base16)
@@ -260,4 +267,7 @@ nix build .\#docs && cp -L result/* docs
 
 # generate patch tool
 whiskers --dry-run --color-overrides ./whiskers.json patch.tera > src/patch.sh
+
+# generate slk themes
+nix build .\#slk && cp -L --no-preserve=mode result/* src/slk
 ```

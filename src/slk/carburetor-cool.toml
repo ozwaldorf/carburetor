@@ -1,0 +1,40 @@
+name = "carburetor cool"
+
+[colors]
+# Blue is focus and links, green is state: online, sent, insert mode
+primary = "#4589ff"
+accent = "#42be65"
+warning = "#fddc69"
+error = "#fa4d56"
+
+background = "#121619"
+# Code and reaction pills, a step above the selected row
+surface = "#343a3f"
+# Composer
+surface_dark = "#090b0c"
+border = "#343a3f"
+text = "#f2f4f8"
+text_muted = "#a2a9b0"
+
+sidebar_background = "#090b0c"
+sidebar_selected_bg = "#21272a"
+sidebar_selected_fg = "#f2f4f8"
+rail_background = "#000000"
+
+# Author names, when colored_usernames is off
+username = "#d4bbff"
+
+# Selected message
+selection_bg_focused = "#21272a"
+selection_bg_unfocused = "#21272a"
+# Text selected with the mouse
+selection_background = "#4d5358"
+selection_foreground = "#f2f4f8"
+compose_insert_bg = "#21272a"
+
+mention_badge_bg = "#fa4d56"
+mention_badge_fg = "#000000"
+self_mention_bg = "#fddc69"
+self_mention_fg = "#000000"
+search_highlight_bg = "#fe832b"
+search_highlight_fg = "#000000"

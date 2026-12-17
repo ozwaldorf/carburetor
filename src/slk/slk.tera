@@ -1,0 +1,49 @@
+---
+whiskers:
+  version: "2.4.0"
+  matrix:
+    # No latte, the palette only overrides the dark flavors
+    - variant: ["mocha", "macchiato", "frappe"]
+  filename: "catppuccin-{{ variant }}.toml"
+---
+{%- set c = flavors[variant].colors -%}
+name = "Catppuccin {{ variant }}"
+
+[colors]
+# Blue is focus and links, green is state: online, sent, insert mode
+primary = "#{{ c.blue.hex }}"
+accent = "#{{ c.green.hex }}"
+warning = "#{{ c.yellow.hex }}"
+error = "#{{ c.red.hex }}"
+
+background = "#{{ c.base.hex }}"
+# Code and reaction pills, a step above the selected row
+surface = "#{{ c.surface1.hex }}"
+# Composer
+surface_dark = "#{{ c.mantle.hex }}"
+border = "#{{ c.surface1.hex }}"
+text = "#{{ c.text.hex }}"
+text_muted = "#{{ c.overlay2.hex }}"
+
+sidebar_background = "#{{ c.mantle.hex }}"
+sidebar_selected_bg = "#{{ c.surface0.hex }}"
+sidebar_selected_fg = "#{{ c.text.hex }}"
+rail_background = "#{{ c.crust.hex }}"
+
+# Author names, when colored_usernames is off
+username = "#{{ c.mauve.hex }}"
+
+# Selected message
+selection_bg_focused = "#{{ c.surface0.hex }}"
+selection_bg_unfocused = "#{{ c.surface0.hex }}"
+# Text selected with the mouse
+selection_background = "#{{ c.surface2.hex }}"
+selection_foreground = "#{{ c.text.hex }}"
+compose_insert_bg = "#{{ c.surface0.hex }}"
+
+mention_badge_bg = "#{{ c.red.hex }}"
+mention_badge_fg = "#{{ c.crust.hex }}"
+self_mention_bg = "#{{ c.yellow.hex }}"
+self_mention_fg = "#{{ c.crust.hex }}"
+search_highlight_bg = "#{{ c.peach.hex }}"
+search_highlight_fg = "#{{ c.crust.hex }}"

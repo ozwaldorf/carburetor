@@ -11,6 +11,7 @@ args@{
     (import ./gtk.nix args)
     (import ./hyprland.nix args)
     (import ./hyprlock.nix args)
+    (import ./slk.nix args)
     (import ./webcord.nix args)
     (import ./wezterm.nix args)
     (import ./vesktop.nix args)

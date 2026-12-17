@@ -229,6 +229,29 @@ boolean
 
 
 
+## carburetor\.themes\.slk\.enable
+
+
+
+Whether to enable installing carburetor themes to slk\.
+
+
+
+*Type:*
+boolean
+
+
+
+*Default:*
+` false `
+
+
+
+*Example:*
+` true `
+
+
+
 ## carburetor\.themes\.vesktop\.enable
 
 
